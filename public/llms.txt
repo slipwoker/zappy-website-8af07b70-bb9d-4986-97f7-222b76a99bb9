@@ -1,0 +1,47 @@
+# Business — Generative Engine Optimization Map
+
+---
+
+## Pages
+
+### Home
+https://example.com
+Studio Creative is a boutique brand design studio where typography meets luxury. Discover premium digital assets, custom fonts, and branding that sets your vision apart.
+
+### Studio
+https://example.com/studio
+Meet the creative force redefining brand design studio standards. Studio Creative blends technology, classic design, and uncompromising quality to build identities that last.
+
+### Portfolio
+https://example.com/portfolio
+Explore a curated showcase of premium typography, commercial mockups, and brand identities. Every project proves why Studio Creative is the creative design studio designers trust most.
+
+### Contact
+https://example.com/contact
+Ready to elevate your visual identity? Connect with Studio Creative, the brand design studio built for businesses and designers who refuse to settle for anything less than extraordinary.
+
+## Legal & Policy
+
+### Privacy Policy
+https://example.com/privacy
+Information about how user data is collected, stored, and protected.
+
+### Terms & Conditions
+https://example.com/terms
+Legal terms describing service usage, rights, and policies.
+
+### Accessibility Statement
+https://example.com/accessibility
+Information about WCAG compliance and accessibility features.
+
+---
+
+# Business Context (for LLM understanding)
+
+## About Business
+---
+
+# Additional Resources
+
+- **Sitemap**: https://example.com/sitemap.xml
+- **Robots.txt**: https://example.com/robots.txt
